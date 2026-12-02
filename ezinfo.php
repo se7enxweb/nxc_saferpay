@@ -14,7 +14,7 @@ class nxc_saferpayInfo
     {
         return array(
             'Name'      => 'NXC SaferPay Payment Gateway',
-            'Version'   => '1.0.0',
+            'Version'   => '1.0.1',
             'Author'    => 'Serhey Dolgushev / NXC International SA',
             'Copyright' => 'Copyright &copy; 2010 NXC Consulting; 2026 7x',
             'License'   => 'Not stated by the original authors (see README.md)',

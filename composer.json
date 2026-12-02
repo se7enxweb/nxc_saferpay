@@ -7,7 +7,7 @@
         "issues": "https://github.com/se7enxweb/nxc_saferpay/issues",
         "source": "https://github.com/se7enxweb/nxc_saferpay"
     },
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Serhey Dolgushev",
@@ -24,10 +24,11 @@
         "php": ">=8.0",
         "ext-curl": "*",
         "ext-dom": "*",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
         "installer-name": "nxc_saferpay",
+        "exponential-extension-name": "nxc_saferpay",
         "ezpublish-legacy-extension-name": "nxc_saferpay"
     }
 }
