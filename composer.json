@@ -27,6 +27,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "installer-name": "nxc_saferpay",
         "exponential-extension-name": "nxc_saferpay",
         "ezpublish-legacy-extension-name": "nxc_saferpay"

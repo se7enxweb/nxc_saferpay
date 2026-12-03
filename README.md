@@ -331,3 +331,5 @@ file as soon as one is stated.
 eZ Publish, the system this extension was first written for, was developed by
 eZ Systems and was discontinued by its creator after about 18 years; Exponential
 continues its legacy kernel.
+
+**Official status:** Officially Approved for Exponential 6.
